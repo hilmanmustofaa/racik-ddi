@@ -1,0 +1,6490 @@
+[
+ {
+  "rxcuiA": 6058,
+  "rxcuiB": 136411,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 6058,
+  "rxcuiB": 358263,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 6058,
+  "rxcuiB": 1309396,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 28004,
+  "rxcuiB": 136411,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 28004,
+  "rxcuiB": 358263,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 28004,
+  "rxcuiB": 1309396,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 4917,
+  "rxcuiB": 136411,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 4917,
+  "rxcuiB": 358263,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 4917,
+  "rxcuiB": 1309396,
+  "tingkat": "CONTRAINDICATED",
+  "mekanisme": "Vasodilatasi aditif",
+  "deskripsi": "Hipotensi berat.",
+  "manajemen": "Kontraindikasi; jeda minimal 24-48 jam."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 35827,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 41493,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 140587,
+  "tingkat": "MAJOR",
+  "mekanisme": "NSAID + antikoagulan",
+  "deskripsi": "Risiko perdarahan saluran cerna meningkat.",
+  "manajemen": "Gunakan parasetamol; pantau INR & tanda perdarahan."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "Antikoagulan + antiplatelet aditif",
+  "deskripsi": "Risiko perdarahan serius.",
+  "manajemen": "Hindari bila bisa; pantau INR."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 236991,
+  "tingkat": "MAJOR",
+  "mekanisme": "Antikoagulan + antiplatelet aditif",
+  "deskripsi": "Risiko perdarahan serius.",
+  "manajemen": "Hindari bila bisa; pantau INR."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 1116632,
+  "tingkat": "MAJOR",
+  "mekanisme": "Antikoagulan + antiplatelet aditif",
+  "deskripsi": "Risiko perdarahan serius.",
+  "manajemen": "Hindari bila bisa; pantau INR."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 21107,
+  "tingkat": "MAJOR",
+  "mekanisme": "Antikoagulan + antiplatelet aditif",
+  "deskripsi": "Risiko perdarahan serius.",
+  "manajemen": "Hindari bila bisa; pantau INR."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat, risiko perdarahan.",
+  "manajemen": "Pantau INR; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 82122,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat, risiko perdarahan.",
+  "manajemen": "Pantau INR; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 7623,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat, risiko perdarahan.",
+  "manajemen": "Pantau INR; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat, risiko perdarahan.",
+  "manajemen": "Pantau INR; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat.",
+  "manajemen": "Pantau INR."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat.",
+  "manajemen": "Pantau INR."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP2C9",
+  "deskripsi": "INR meningkat tajam.",
+  "manajemen": "Pantau INR; turunkan dosis warfarin."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP2C9",
+  "deskripsi": "INR meningkat tajam.",
+  "manajemen": "Pantau INR; turunkan dosis warfarin."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 11289,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP2C9",
+  "deskripsi": "INR meningkat tajam.",
+  "manajemen": "Pantau INR; turunkan dosis warfarin."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP2C9",
+  "deskripsi": "INR meningkat tajam.",
+  "manajemen": "Pantau INR; turunkan dosis warfarin."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 103866,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP2C9",
+  "deskripsi": "INR meningkat tajam.",
+  "manajemen": "Pantau INR; turunkan dosis."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme warfarin",
+  "deskripsi": "INR meningkat bertahap.",
+  "manajemen": "Turunkan dosis warfarin 30-50%; pantau INR."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati/rhabdomiolisis (klaritromisin + simvastatin = kontraindikasi).",
+  "manajemen": "Hentikan statin selama terapi atau ganti statin non-3A4."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati/rhabdomiolisis (klaritromisin + simvastatin = kontraindikasi).",
+  "manajemen": "Hentikan statin selama terapi atau ganti statin non-3A4."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati/rhabdomiolisis (klaritromisin + simvastatin = kontraindikasi).",
+  "manajemen": "Hentikan statin selama terapi atau ganti statin non-3A4."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati/rhabdomiolisis (klaritromisin + simvastatin = kontraindikasi).",
+  "manajemen": "Hentikan statin selama terapi atau ganti statin non-3A4."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati/rhabdomiolisis (klaritromisin + simvastatin = kontraindikasi).",
+  "manajemen": "Hentikan statin selama terapi atau ganti statin non-3A4."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati/rhabdomiolisis (klaritromisin + simvastatin = kontraindikasi).",
+  "manajemen": "Hentikan statin selama terapi atau ganti statin non-3A4."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 36567,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 83367,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 6472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 6472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko rhabdomiolisis.",
+  "manajemen": "Hindari; pertimbangkan rosuvastatin/pravastatin."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 36567,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 83367,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 36567,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati.",
+  "manajemen": "Batasi simvastatin ≤20mg/hari."
+ },
+ {
+  "rxcuiA": 83367,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati.",
+  "manajemen": "Batasi simvastatin ≤20mg/hari."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Risiko miopati.",
+  "manajemen": "Batasi simvastatin ≤20mg/hari."
+ },
+ {
+  "rxcuiA": 4719,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Gangguan metabolisme statin",
+  "deskripsi": "Risiko rhabdomiolisis (gemfibrozil terburuk).",
+  "manajemen": "Hindari gemfibrozil; fenofibrat lebih aman + pantau."
+ },
+ {
+  "rxcuiA": 8703,
+  "rxcuiB": 36567,
+  "tingkat": "MAJOR",
+  "mekanisme": "Gangguan metabolisme statin",
+  "deskripsi": "Risiko rhabdomiolisis (gemfibrozil terburuk).",
+  "manajemen": "Hindari gemfibrozil; fenofibrat lebih aman + pantau."
+ },
+ {
+  "rxcuiA": 4719,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Gangguan metabolisme statin",
+  "deskripsi": "Risiko rhabdomiolisis (gemfibrozil terburuk).",
+  "manajemen": "Hindari gemfibrozil; fenofibrat lebih aman + pantau."
+ },
+ {
+  "rxcuiA": 8703,
+  "rxcuiB": 83367,
+  "tingkat": "MAJOR",
+  "mekanisme": "Gangguan metabolisme statin",
+  "deskripsi": "Risiko rhabdomiolisis (gemfibrozil terburuk).",
+  "manajemen": "Hindari gemfibrozil; fenofibrat lebih aman + pantau."
+ },
+ {
+  "rxcuiA": 4719,
+  "rxcuiB": 6472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Gangguan metabolisme statin",
+  "deskripsi": "Risiko rhabdomiolisis (gemfibrozil terburuk).",
+  "manajemen": "Hindari gemfibrozil; fenofibrat lebih aman + pantau."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 8703,
+  "tingkat": "MAJOR",
+  "mekanisme": "Gangguan metabolisme statin",
+  "deskripsi": "Risiko rhabdomiolisis (gemfibrozil terburuk).",
+  "manajemen": "Hindari gemfibrozil; fenofibrat lebih aman + pantau."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 9997,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 29046,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 29046,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 29046,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 35296,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35296,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35296,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 203123,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 142424,
+  "rxcuiB": 203123,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 203123,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 54552,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 54552,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 54552,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 52175,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 52175,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 52175,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 69749,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 69749,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 69749,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 214354,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 142424,
+  "rxcuiB": 214354,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 214354,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 73494,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 73494,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 73494,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 83818,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 83818,
+  "rxcuiB": 142424,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 83818,
+  "rxcuiB": 298869,
+  "tingkat": "MAJOR",
+  "mekanisme": "Retensi kalium aditif",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium serum & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 8591,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 29046,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 35296,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 203123,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 54552,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 52175,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 69749,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 214354,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 73494,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 8591,
+  "rxcuiB": 83818,
+  "tingkat": "MAJOR",
+  "mekanisme": "Beban kalium",
+  "deskripsi": "Risiko hiperkalemia.",
+  "manajemen": "Pantau kalium."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 6448,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan klirens litium",
+  "deskripsi": "Toksisitas litium.",
+  "manajemen": "Pantau kadar litium."
+ },
+ {
+  "rxcuiA": 6448,
+  "rxcuiB": 29046,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan klirens litium",
+  "deskripsi": "Toksisitas litium.",
+  "manajemen": "Pantau kadar litium."
+ },
+ {
+  "rxcuiA": 6448,
+  "rxcuiB": 35296,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan klirens litium",
+  "deskripsi": "Toksisitas litium.",
+  "manajemen": "Pantau kadar litium."
+ },
+ {
+  "rxcuiA": 6448,
+  "rxcuiB": 203123,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan klirens litium",
+  "deskripsi": "Toksisitas litium.",
+  "manajemen": "Pantau kadar litium."
+ },
+ {
+  "rxcuiA": 6448,
+  "rxcuiB": 54552,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan klirens litium",
+  "deskripsi": "Toksisitas litium.",
+  "manajemen": "Pantau kadar litium."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan klirens digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Turunkan dosis digoksin ~50%; pantau kadar."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 10438,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 10438,
+  "rxcuiB": 82122,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 7623,
+  "rxcuiB": 10438,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 10438,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 235851,
+  "rxcuiB": 388049,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 388049,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 7623,
+  "rxcuiB": 388049,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 388049,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP1A2",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar teofilin."
+ },
+ {
+  "rxcuiA": 10438,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme teofilin",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 10438,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme teofilin",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 388049,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme teofilin",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 388049,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi metabolisme teofilin",
+  "deskripsi": "Toksisitas teofilin.",
+  "manajemen": "Pantau kadar; sesuaikan dosis."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 6851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 7258,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 6851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 35827,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 41493,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 8356,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 6851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 6851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 6851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 140587,
+  "tingkat": "MAJOR",
+  "mekanisme": "Menurunkan ekskresi MTX",
+  "deskripsi": "Toksisitas metotreksat.",
+  "manajemen": "Hindari NSAID pada dosis MTX tinggi; pantau."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 10829,
+  "tingkat": "MAJOR",
+  "mekanisme": "Antifolat aditif",
+  "deskripsi": "Risiko mielosupresi berat.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 6851,
+  "rxcuiB": 10178,
+  "tingkat": "MAJOR",
+  "mekanisme": "Antifolat aditif",
+  "deskripsi": "Risiko mielosupresi berat.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 519,
+  "rxcuiB": 1256,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi xanthine oxidase",
+  "deskripsi": "Risiko mielosupresi berat.",
+  "manajemen": "Turunkan dosis azatioprin/6-MP 25-33%."
+ },
+ {
+  "rxcuiA": 103,
+  "rxcuiB": 519,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi xanthine oxidase",
+  "deskripsi": "Risiko mielosupresi berat.",
+  "manajemen": "Turunkan dosis azatioprin/6-MP 25-33%."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 155137,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau gejala."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 227224,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau gejala."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau gejala."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 10689,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau gejala."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau gejala."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 203143,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau gejala."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 227224,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 227224,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 235830,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 235830,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 235988,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 321988,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 203143,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 203143,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari kombinasi."
+ },
+ {
+  "rxcuiA": 3322,
+  "rxcuiB": 1008493,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 1008493,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 6470,
+  "rxcuiB": 1008493,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 21241,
+  "rxcuiB": 1008493,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 142441,
+  "rxcuiB": 1008493,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 3322,
+  "rxcuiB": 235751,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 235751,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 6470,
+  "rxcuiB": 235751,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 21241,
+  "rxcuiB": 235751,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 142441,
+  "rxcuiB": 235751,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 3322,
+  "rxcuiB": 142436,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 142436,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 6470,
+  "rxcuiB": 142436,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 21241,
+  "rxcuiB": 142436,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 3322,
+  "rxcuiB": 10689,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 10689,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 6470,
+  "rxcuiB": 10689,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 21241,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 3322,
+  "rxcuiB": 7804,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 7804,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 6470,
+  "rxcuiB": 7804,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 7804,
+  "rxcuiB": 21241,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 7804,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Depresi SSP/napas aditif",
+  "deskripsi": "Risiko sedasi berat & depresi napas.",
+  "manajemen": "Hindari; bila perlu dosis minimal & pantau."
+ },
+ {
+  "rxcuiA": 36567,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 83367,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 104416,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 104416,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 85762,
+  "rxcuiB": 104416,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 7417,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 7417,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 6135,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 4450,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 121243,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 142441,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 85762,
+  "rxcuiB": 142441,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 6135,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 4450,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 121243,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 136411,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 85762,
+  "rxcuiB": 136411,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 121243,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 203211,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 85762,
+  "rxcuiB": 358263,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 6135,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 4450,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 42316,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 42316,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 42316,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 42316,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 42316,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 42316,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 42316,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 42316,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 42316,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 51272,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 51272,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 51272,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 51272,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 51272,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 51272,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 51272,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 51272,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 51272,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 28031,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 121243,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 11170,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 203211,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 85762,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 6135,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 28031,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 4450,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 121243,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 11170,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 203211,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 85762,
+  "tingkat": "MAJOR",
+  "mekanisme": "Inhibisi CYP3A4",
+  "deskripsi": "Kadar obat substrat meningkat → risiko toksisitas.",
+  "manajemen": "Pantau efek samping; pertimbangkan turunkan dosis substrat."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203114,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 203114,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 235851,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 217483,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203148,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 235851,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 235851,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 235851,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 235851,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 82122,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 82122,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 104728,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 82122,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 82122,
+  "rxcuiB": 153972,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 139462,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 139462,
+  "rxcuiB": 153972,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 104728,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 21212,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 21212,
+  "rxcuiB": 153972,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 104728,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 24351,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 24351,
+  "rxcuiB": 153972,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 217483,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203148,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 236099,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 321988,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 388472,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 1298839,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203148,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 217483,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 217483,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 217483,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 217483,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 104728,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 104728,
+  "rxcuiB": 153972,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203148,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203148,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 203148,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 203148,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 236099,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 236099,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 236099,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 153972,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 321988,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 153972,
+  "rxcuiB": 388472,
+  "tingkat": "MAJOR",
+  "mekanisme": "Perpanjangan interval QT aditif",
+  "deskripsi": "Risiko aritmia (torsades de pointes).",
+  "manajemen": "Hindari kombinasi; bila perlu pantau EKG & elektrolit."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 227224,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 155137,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 203143,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 155137,
+  "rxcuiB": 203168,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 155137,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 227224,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 227224,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 227224,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203143,
+  "rxcuiB": 227224,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203168,
+  "rxcuiB": 227224,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 227224,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 235830,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203143,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203168,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 235830,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 203143,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 203168,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 142436,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203143,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203168,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 321988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203143,
+  "rxcuiB": 203168,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 203143,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 235988,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203168,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 235988,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 203168,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 476250,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 203168,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 10689,
+  "rxcuiB": 142436,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 142436,
+  "rxcuiB": 203168,
+  "tingkat": "MAJOR",
+  "mekanisme": "Serotonergik aditif",
+  "deskripsi": "Risiko sindrom serotonin.",
+  "manajemen": "Hindari; pantau agitasi, hipertermia, klonus."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 155137,
+  "tingkat": "MODERATE",
+  "mekanisme": "SSRI menambah risiko perdarahan",
+  "deskripsi": "Risiko perdarahan meningkat.",
+  "manajemen": "Pantau tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 227224,
+  "tingkat": "MODERATE",
+  "mekanisme": "SSRI menambah risiko perdarahan",
+  "deskripsi": "Risiko perdarahan meningkat.",
+  "manajemen": "Pantau tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 235830,
+  "tingkat": "MODERATE",
+  "mekanisme": "SSRI menambah risiko perdarahan",
+  "deskripsi": "Risiko perdarahan meningkat.",
+  "manajemen": "Pantau tanda perdarahan."
+ },
+ {
+  "rxcuiA": 2556,
+  "rxcuiB": 11289,
+  "tingkat": "MODERATE",
+  "mekanisme": "SSRI menambah risiko perdarahan",
+  "deskripsi": "Risiko perdarahan meningkat.",
+  "manajemen": "Pantau tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 321988,
+  "tingkat": "MODERATE",
+  "mekanisme": "SSRI menambah risiko perdarahan",
+  "deskripsi": "Risiko perdarahan meningkat.",
+  "manajemen": "Pantau tanda perdarahan."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 203143,
+  "tingkat": "MODERATE",
+  "mekanisme": "SSRI menambah risiko perdarahan",
+  "deskripsi": "Risiko perdarahan meningkat.",
+  "manajemen": "Pantau tanda perdarahan."
+ },
+ {
+  "rxcuiA": 8640,
+  "rxcuiB": 11289,
+  "tingkat": "MODERATE",
+  "mekanisme": "Risiko perdarahan/ulkus GI",
+  "deskripsi": "Perdarahan GI & perubahan INR.",
+  "manajemen": "Pantau INR & keluhan GI."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Risiko perdarahan/ulkus GI",
+  "deskripsi": "Perdarahan GI & perubahan INR.",
+  "manajemen": "Pantau INR & keluhan GI."
+ },
+ {
+  "rxcuiA": 11289,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Risiko perdarahan/ulkus GI",
+  "deskripsi": "Perdarahan GI & perubahan INR.",
+  "manajemen": "Pantau INR & keluhan GI."
+ },
+ {
+  "rxcuiA": 236991,
+  "rxcuiB": 283742,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi CYP2C19",
+  "deskripsi": "Menurunkan efektivitas clopidogrel.",
+  "manajemen": "Gunakan pantoprazol."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 3355,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 8356,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 6142,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 5781,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1191,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 236991,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 1116632,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 21107,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 21107,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 21107,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 21107,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "Antiplatelet + NSAID",
+  "deskripsi": "Risiko perdarahan GI; ibuprofen menurunkan efek antiplatelet aspirin.",
+  "manajemen": "Beri jeda; hindari pemakaian rutin bersama."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 3355,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 8356,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 6142,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 5781,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1998,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 29046,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 29046,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 29046,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 29046,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35296,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35296,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 35296,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35296,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 203123,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 54552,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 54552,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ACEi",
+  "deskripsi": "Tekanan darah naik & risiko ginjal (triple whammy bila + diuretik).",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 52175,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 52175,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 69749,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 69749,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 214354,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 73494,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 73494,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 83818,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 83818,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek ARB",
+  "deskripsi": "Tekanan darah naik & risiko ginjal.",
+  "manajemen": "Pantau TD & fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 4603,
+  "tingkat": "MODERATE",
+  "mekanisme": "Hipokalemia akibat diuretik",
+  "deskripsi": "Hipokalemia memicu toksisitas digoksin.",
+  "manajemen": "Pantau kalium & kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 5487,
+  "tingkat": "MODERATE",
+  "mekanisme": "Hipokalemia akibat diuretik",
+  "deskripsi": "Hipokalemia memicu toksisitas digoksin.",
+  "manajemen": "Pantau kalium & kadar digoksin."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 3407,
+  "tingkat": "MODERATE",
+  "mekanisme": "Hipokalemia akibat diuretik",
+  "deskripsi": "Hipokalemia memicu toksisitas digoksin.",
+  "manajemen": "Pantau kalium & kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 3407,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Meningkatkan kadar digoksin",
+  "deskripsi": "Toksisitas digoksin.",
+  "manajemen": "Pantau kadar digoksin."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 8640,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 22690,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 8640,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 22690,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 8640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 22690,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 8640,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 155323,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 22690,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "Iritasi GI aditif",
+  "deskripsi": "Risiko ulkus/perdarahan GI.",
+  "manajemen": "Tambahkan gastroprotektor; pantau."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 8356,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 6142,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 9997,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 5781,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 9997,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 142424,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 140587,
+  "rxcuiB": 298869,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan ginjal & kalium",
+  "deskripsi": "Risiko hiperkalemia & penurunan fungsi ginjal.",
+  "manajemen": "Pantau kalium & ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 4603,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 5487,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 3355,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 8356,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 8356,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 8356,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 6142,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 6142,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 6142,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 5781,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 5781,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 5781,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4603,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 5487,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 1808,
+  "rxcuiB": 140587,
+  "tingkat": "MODERATE",
+  "mekanisme": "NSAID menurunkan efek diuretik",
+  "deskripsi": "Penurunan efek & risiko ginjal.",
+  "manajemen": "Pantau TD, edema, fungsi ginjal."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 6135,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 28031,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 4815,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 121243,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 6135,
+  "rxcuiB": 25789,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 25789,
+  "rxcuiB": 28031,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 25789,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 25789,
+  "rxcuiB": 121243,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 6135,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 28031,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4450,
+  "rxcuiB": 4816,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 121243,
+  "tingkat": "MODERATE",
+  "mekanisme": "Inhibisi metabolisme sulfonilurea",
+  "deskripsi": "Risiko hipoglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 235851,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 82122,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 7623,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4815,
+  "rxcuiB": 139462,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 25789,
+  "rxcuiB": 235851,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 25789,
+  "rxcuiB": 82122,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 7623,
+  "rxcuiB": 25789,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 25789,
+  "rxcuiB": 139462,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 235851,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 82122,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 7623,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 4816,
+  "rxcuiB": 139462,
+  "tingkat": "MODERATE",
+  "mekanisme": "Gangguan glikemik",
+  "deskripsi": "Hipo/hiperglikemia.",
+  "manajemen": "Pantau gula darah."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 36567,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 36567,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 36567,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 36567,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 83367,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 83367,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 83367,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 83367,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 9384,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 6472,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 8183,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 6472,
+  "rxcuiB": 8134,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 104416,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 104416,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 104416,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 104416,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 9384,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 7417,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 8183,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 7417,
+  "rxcuiB": 8134,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 9384,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 4316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 8183,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 4316,
+  "rxcuiB": 8134,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 142441,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 142441,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 142441,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 142441,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 9384,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 2002,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 8183,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 596,
+  "rxcuiB": 8134,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 136411,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 136411,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 136411,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 136411,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 358263,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 358263,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 358263,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 358263,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 9384,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 3008,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 8183,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 8134,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 51272,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 51272,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 51272,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 51272,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 9384,
+  "rxcuiB": 236099,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 236099,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8183,
+  "rxcuiB": 236099,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 8134,
+  "rxcuiB": 236099,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 9384,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 8183,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 2002,
+  "rxcuiB": 8134,
+  "tingkat": "MODERATE",
+  "mekanisme": "Induksi CYP3A4",
+  "deskripsi": "Kadar obat substrat menurun → efek berkurang.",
+  "manajemen": "Pantau efikasi; mungkin perlu naikkan dosis."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 5640,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 5640,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 7258,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 7258,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 3355,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 3355,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3355,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 35827,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 35827,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 41493,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 41493,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 6693,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 6693,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 42316,
+  "rxcuiB": 1596450,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 3008,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 641,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ },
+ {
+  "rxcuiA": 3008,
+  "rxcuiB": 42316,
+  "tingkat": "MODERATE",
+  "mekanisme": "Nefrotoksisitas aditif",
+  "deskripsi": "Risiko gangguan fungsi ginjal.",
+  "manajemen": "Pantau fungsi ginjal & jaga hidrasi."
+ }
+]

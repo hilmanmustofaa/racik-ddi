@@ -1,0 +1,952 @@
+[
+ {
+  "rxcui": 519,
+  "namaEn": "allopurinol",
+  "namaId": "Alopurinol",
+  "kelas": [
+   "allopurinol"
+  ]
+ },
+ {
+  "rxcui": 596,
+  "namaEn": "alprazolam",
+  "namaId": "Alprazolam",
+  "kelas": [
+   "benzo",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 641,
+  "namaEn": "amikacin",
+  "namaId": "Amikasin",
+  "kelas": [
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 142424,
+  "namaEn": "amiloride",
+  "namaId": "Amilorid",
+  "kelas": [
+   "ksparing"
+  ]
+ },
+ {
+  "rxcui": 388049,
+  "namaEn": "aminophylline",
+  "namaId": "Aminofilin",
+  "kelas": [
+   "theophylline"
+  ]
+ },
+ {
+  "rxcui": 203114,
+  "namaEn": "amiodarone",
+  "namaId": "Amiodaron",
+  "kelas": [
+   "amiodarone",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 203168,
+  "namaEn": "amitriptyline",
+  "namaId": "Amitriptilin",
+  "kelas": [
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 104416,
+  "namaEn": "amlodipine",
+  "namaId": "Amlodipine",
+  "kelas": [
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 1191,
+  "namaEn": "aspirin",
+  "namaId": "Asetosal (Aspirin)",
+  "kelas": [
+   "aspirin",
+   "antiplatelet"
+  ]
+ },
+ {
+  "rxcui": 83367,
+  "namaEn": "atorvastatin",
+  "namaId": "Atorvastatin",
+  "kelas": [
+   "statin3a4",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 1256,
+  "namaEn": "azathioprine",
+  "namaId": "Azatioprin",
+  "kelas": [
+   "thiopurine"
+  ]
+ },
+ {
+  "rxcui": 1298839,
+  "namaEn": "azithromycin",
+  "namaId": "Azitromisin",
+  "kelas": [
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 1808,
+  "namaEn": "bumetanide",
+  "namaId": "Bumetanid",
+  "kelas": [
+   "diuretic"
+  ]
+ },
+ {
+  "rxcui": 214354,
+  "namaEn": "candesartan",
+  "namaId": "Kandesartan",
+  "kelas": [
+   "arb"
+  ]
+ },
+ {
+  "rxcui": 1998,
+  "namaEn": "captopril",
+  "namaId": "Kaptopril",
+  "kelas": [
+   "acei"
+  ]
+ },
+ {
+  "rxcui": 2002,
+  "namaEn": "carbamazepine",
+  "namaId": "Karbamazepin",
+  "kelas": [
+   "cyp3a4_substrat",
+   "cyp3a4_induktor"
+  ]
+ },
+ {
+  "rxcui": 140587,
+  "namaEn": "celecoxib",
+  "namaId": "Celecoxib",
+  "kelas": [
+   "nsaid"
+  ]
+ },
+ {
+  "rxcui": 104728,
+  "namaEn": "chlorpromazine",
+  "namaId": "Klorpromazin",
+  "kelas": [
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 3008,
+  "namaEn": "ciclosporin",
+  "namaId": "Siklosporin",
+  "kelas": [
+   "cyp3a4_substrat",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 21107,
+  "namaEn": "cilostazol",
+  "namaId": "Cilostazol",
+  "kelas": [
+   "antiplatelet"
+  ]
+ },
+ {
+  "rxcui": 235851,
+  "namaEn": "ciprofloxacin",
+  "namaId": "Siprofloksasin",
+  "kelas": [
+   "quinolone",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 2556,
+  "namaEn": "citalopram",
+  "namaId": "Sitalopram",
+  "kelas": [
+   "ssri",
+   "qt",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 21212,
+  "namaEn": "clarithromycin",
+  "namaId": "Klaritromisin",
+  "kelas": [
+   "macrolide",
+   "cyp3a4_inhibitor",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 21241,
+  "namaEn": "clobazam",
+  "namaId": "Klobazam",
+  "kelas": [
+   "benzo"
+  ]
+ },
+ {
+  "rxcui": 236991,
+  "namaEn": "clopidogrel",
+  "namaId": "Clopidogrel",
+  "kelas": [
+   "clopidogrel",
+   "antiplatelet"
+  ]
+ },
+ {
+  "rxcui": 1008493,
+  "namaEn": "codeine",
+  "namaId": "Kodein",
+  "kelas": [
+   "opioid"
+  ]
+ },
+ {
+  "rxcui": 22690,
+  "namaEn": "dexamethasone",
+  "namaId": "Deksametason",
+  "kelas": [
+   "corticosteroid"
+  ]
+ },
+ {
+  "rxcui": 3322,
+  "namaEn": "diazepam",
+  "namaId": "Diazepam",
+  "kelas": [
+   "benzo"
+  ]
+ },
+ {
+  "rxcui": 3355,
+  "namaEn": "diclofenac",
+  "namaId": "Natrium Diklofenak",
+  "kelas": [
+   "nsaid",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 3407,
+  "namaEn": "digoxin",
+  "namaId": "Digoksin",
+  "kelas": [
+   "digoxin"
+  ]
+ },
+ {
+  "rxcui": 203211,
+  "namaEn": "diltiazem",
+  "namaId": "Diltiazem",
+  "kelas": [
+   "ccbnd",
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 236099,
+  "namaEn": "domperidone",
+  "namaId": "Domperidon",
+  "kelas": [
+   "cyp3a4_substrat",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 476250,
+  "namaEn": "duloxetine",
+  "namaId": "Duloxetin",
+  "kelas": [
+   "snri",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 203123,
+  "namaEn": "enalapril",
+  "namaId": "Enalapril",
+  "kelas": [
+   "acei"
+  ]
+ },
+ {
+  "rxcui": 298869,
+  "namaEn": "eplerenone",
+  "namaId": "Eplerenon",
+  "kelas": [
+   "ksparing"
+  ]
+ },
+ {
+  "rxcui": 24351,
+  "namaEn": "erythromycin",
+  "namaId": "Eritromisin",
+  "kelas": [
+   "macrolide",
+   "cyp3a4_inhibitor",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 321988,
+  "namaEn": "escitalopram",
+  "namaId": "Escitalopram",
+  "kelas": [
+   "ssri",
+   "qt",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 283742,
+  "namaEn": "esomeprazole",
+  "namaId": "Esomeprazol",
+  "kelas": [
+   "ppi"
+  ]
+ },
+ {
+  "rxcui": 4316,
+  "namaEn": "felodipine",
+  "namaId": "Felodipin",
+  "kelas": [
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 8703,
+  "namaEn": "fenofibrate",
+  "namaId": "Fenofibrat",
+  "kelas": [
+   "fibrate"
+  ]
+ },
+ {
+  "rxcui": 142436,
+  "namaEn": "fentanyl",
+  "namaId": "Fentanil",
+  "kelas": [
+   "opioid",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 4450,
+  "namaEn": "fluconazole",
+  "namaId": "Flukonazol",
+  "kelas": [
+   "azole",
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 227224,
+  "namaEn": "fluoxetine",
+  "namaId": "Fluoxetin",
+  "kelas": [
+   "ssri",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 203143,
+  "namaEn": "fluvoxamine",
+  "namaId": "Fluvoksamin",
+  "kelas": [
+   "ssri",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 4603,
+  "namaEn": "furosemide",
+  "namaId": "Furosemid",
+  "kelas": [
+   "diuretic"
+  ]
+ },
+ {
+  "rxcui": 4719,
+  "namaEn": "gemfibrozil",
+  "namaId": "Gemfibrozil",
+  "kelas": [
+   "fibrate"
+  ]
+ },
+ {
+  "rxcui": 1596450,
+  "namaEn": "gentamicin",
+  "namaId": "Gentamisin",
+  "kelas": [
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 4815,
+  "namaEn": "glibenclamide",
+  "namaId": "Glibenklamid",
+  "kelas": [
+   "sulfonylurea"
+  ]
+ },
+ {
+  "rxcui": 4816,
+  "namaEn": "gliclazide",
+  "namaId": "Gliklazid",
+  "kelas": [
+   "sulfonylurea"
+  ]
+ },
+ {
+  "rxcui": 25789,
+  "namaEn": "glimepiride",
+  "namaId": "Glimepirid",
+  "kelas": [
+   "sulfonylurea"
+  ]
+ },
+ {
+  "rxcui": 217483,
+  "namaEn": "haloperidol",
+  "namaId": "Haloperidol",
+  "kelas": [
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 5487,
+  "namaEn": "hydrochlorothiazide",
+  "namaId": "Hidroklorotiazid (HCT)",
+  "kelas": [
+   "diuretic"
+  ]
+ },
+ {
+  "rxcui": 153972,
+  "namaEn": "hydroxychloroquine",
+  "namaId": "Hidroksiklorokuin",
+  "kelas": [
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 5640,
+  "namaEn": "ibuprofen",
+  "namaId": "Ibuprofen",
+  "kelas": [
+   "nsaid",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 5781,
+  "namaEn": "indomethacin",
+  "namaId": "Indometasin",
+  "kelas": [
+   "nsaid"
+  ]
+ },
+ {
+  "rxcui": 83818,
+  "namaEn": "irbesartan",
+  "namaId": "Irbesartan",
+  "kelas": [
+   "arb"
+  ]
+ },
+ {
+  "rxcui": 6058,
+  "namaEn": "isosorbide dinitrate",
+  "namaId": "Isosorbid Dinitrat (ISDN)",
+  "kelas": [
+   "nitrate"
+  ]
+ },
+ {
+  "rxcui": 28004,
+  "namaEn": "isosorbide mononitrate",
+  "namaId": "Isosorbid Mononitrat",
+  "kelas": [
+   "nitrate"
+  ]
+ },
+ {
+  "rxcui": 28031,
+  "namaEn": "itraconazole",
+  "namaId": "Itrakonazol",
+  "kelas": [
+   "azole",
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 6135,
+  "namaEn": "ketoconazole",
+  "namaId": "Ketokonazol",
+  "kelas": [
+   "azole",
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 6142,
+  "namaEn": "ketoprofen",
+  "namaId": "Ketoprofen",
+  "kelas": [
+   "nsaid"
+  ]
+ },
+ {
+  "rxcui": 35827,
+  "namaEn": "ketorolac",
+  "namaId": "Ketorolac",
+  "kelas": [
+   "nsaid",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 82122,
+  "namaEn": "levofloxacin",
+  "namaId": "Levofloksasin",
+  "kelas": [
+   "quinolone",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 29046,
+  "namaEn": "lisinopril",
+  "namaId": "Lisinopril",
+  "kelas": [
+   "acei"
+  ]
+ },
+ {
+  "rxcui": 6448,
+  "namaEn": "lithium",
+  "namaId": "Litium",
+  "kelas": [
+   "lithium"
+  ]
+ },
+ {
+  "rxcui": 6470,
+  "namaEn": "lorazepam",
+  "namaId": "Lorazepam",
+  "kelas": [
+   "benzo"
+  ]
+ },
+ {
+  "rxcui": 52175,
+  "namaEn": "losartan",
+  "namaId": "Losartan",
+  "kelas": [
+   "arb"
+  ]
+ },
+ {
+  "rxcui": 6472,
+  "namaEn": "lovastatin",
+  "namaId": "Lovastatin",
+  "kelas": [
+   "statin3a4",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 6693,
+  "namaEn": "mefenamic acid",
+  "namaId": "Asam Mefenamat",
+  "kelas": [
+   "nsaid",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 41493,
+  "namaEn": "meloxicam",
+  "namaId": "Meloxicam",
+  "kelas": [
+   "nsaid",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 103,
+  "namaEn": "mercaptopurine",
+  "namaId": "Merkaptopurin",
+  "kelas": [
+   "thiopurine"
+  ]
+ },
+ {
+  "rxcui": 6851,
+  "namaEn": "methotrexate",
+  "namaId": "Metotreksat",
+  "kelas": [
+   "methotrexate"
+  ]
+ },
+ {
+  "rxcui": 155323,
+  "namaEn": "methylprednisolone",
+  "namaId": "Metilprednisolon",
+  "kelas": [
+   "corticosteroid"
+  ]
+ },
+ {
+  "rxcui": 103866,
+  "namaEn": "metronidazole",
+  "namaId": "Metronidazol",
+  "kelas": [
+   "metronidazole"
+  ]
+ },
+ {
+  "rxcui": 142441,
+  "namaEn": "midazolam",
+  "namaId": "Midazolam",
+  "kelas": [
+   "benzo",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 235751,
+  "namaEn": "morphine",
+  "namaId": "Morfin",
+  "kelas": [
+   "opioid"
+  ]
+ },
+ {
+  "rxcui": 139462,
+  "namaEn": "moxifloxacin",
+  "namaId": "Moksifloksasin",
+  "kelas": [
+   "quinolone",
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 7258,
+  "namaEn": "naproxen",
+  "namaId": "Naproxen",
+  "kelas": [
+   "nsaid",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 7417,
+  "namaEn": "nifedipine",
+  "namaId": "Nifedipin",
+  "kelas": [
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 4917,
+  "namaEn": "nitroglycerin",
+  "namaId": "Nitrogliserin",
+  "kelas": [
+   "nitrate"
+  ]
+ },
+ {
+  "rxcui": 7623,
+  "namaEn": "ofloxacin",
+  "namaId": "Ofloksasin",
+  "kelas": [
+   "quinolone"
+  ]
+ },
+ {
+  "rxcui": 203148,
+  "namaEn": "ondansetron",
+  "namaId": "Ondansetron",
+  "kelas": [
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 7804,
+  "namaEn": "oxycodone",
+  "namaId": "Oksikodon",
+  "kelas": [
+   "opioid"
+  ]
+ },
+ {
+  "rxcui": 235830,
+  "namaEn": "paroxetine",
+  "namaId": "Paroxetin",
+  "kelas": [
+   "ssri",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 54552,
+  "namaEn": "perindopril",
+  "namaId": "Perindopril",
+  "kelas": [
+   "acei"
+  ]
+ },
+ {
+  "rxcui": 8134,
+  "namaEn": "phenobarbital",
+  "namaId": "Fenobarbital",
+  "kelas": [
+   "cyp3a4_induktor"
+  ]
+ },
+ {
+  "rxcui": 8183,
+  "namaEn": "phenytoin",
+  "namaId": "Fenitoin",
+  "kelas": [
+   "cyp3a4_induktor"
+  ]
+ },
+ {
+  "rxcui": 8356,
+  "namaEn": "piroxicam",
+  "namaId": "Piroxicam",
+  "kelas": [
+   "nsaid"
+  ]
+ },
+ {
+  "rxcui": 8591,
+  "namaEn": "potassium chloride",
+  "namaId": "Kalium Klorida (KSR)",
+  "kelas": [
+   "ksupp"
+  ]
+ },
+ {
+  "rxcui": 8640,
+  "namaEn": "prednisone",
+  "namaId": "Prednison",
+  "kelas": [
+   "corticosteroid"
+  ]
+ },
+ {
+  "rxcui": 51272,
+  "namaEn": "quetiapine",
+  "namaId": "Kuetiapin",
+  "kelas": [
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 388472,
+  "namaEn": "quinine",
+  "namaId": "Kuinin",
+  "kelas": [
+   "qt"
+  ]
+ },
+ {
+  "rxcui": 35296,
+  "namaEn": "ramipril",
+  "namaId": "Ramipril",
+  "kelas": [
+   "acei"
+  ]
+ },
+ {
+  "rxcui": 9384,
+  "namaEn": "rifampicin",
+  "namaId": "Rifampisin",
+  "kelas": [
+   "cyp3a4_induktor"
+  ]
+ },
+ {
+  "rxcui": 85762,
+  "namaEn": "ritonavir",
+  "namaId": "Ritonavir",
+  "kelas": [
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 155137,
+  "namaEn": "sertraline",
+  "namaId": "Sertralin",
+  "kelas": [
+   "ssri",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 136411,
+  "namaEn": "sildenafil",
+  "namaId": "Sildenafil",
+  "kelas": [
+   "pde5",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 36567,
+  "namaEn": "simvastatin",
+  "namaId": "Simvastatin",
+  "kelas": [
+   "statin3a4",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 9997,
+  "namaEn": "spironolactone",
+  "namaId": "Spironolakton",
+  "kelas": [
+   "ksparing"
+  ]
+ },
+ {
+  "rxcui": 10178,
+  "namaEn": "sulfamethoxazole",
+  "namaId": "Sulfametoksazol (Kotrimoksazol)",
+  "kelas": [
+   "antifolate"
+  ]
+ },
+ {
+  "rxcui": 42316,
+  "namaEn": "tacrolimus",
+  "namaId": "Takrolimus",
+  "kelas": [
+   "cyp3a4_substrat",
+   "nefrotoksik"
+  ]
+ },
+ {
+  "rxcui": 358263,
+  "namaEn": "tadalafil",
+  "namaId": "Tadalafil",
+  "kelas": [
+   "pde5",
+   "cyp3a4_substrat"
+  ]
+ },
+ {
+  "rxcui": 73494,
+  "namaEn": "telmisartan",
+  "namaId": "Telmisartan",
+  "kelas": [
+   "arb"
+  ]
+ },
+ {
+  "rxcui": 10438,
+  "namaEn": "theophylline",
+  "namaId": "Teofilin",
+  "kelas": [
+   "theophylline"
+  ]
+ },
+ {
+  "rxcui": 1116632,
+  "namaEn": "ticagrelor",
+  "namaId": "Ticagrelor",
+  "kelas": [
+   "antiplatelet"
+  ]
+ },
+ {
+  "rxcui": 10689,
+  "namaEn": "tramadol",
+  "namaId": "Tramadol",
+  "kelas": [
+   "serotonergic",
+   "opioid",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 10829,
+  "namaEn": "trimethoprim",
+  "namaId": "Trimetoprim",
+  "kelas": [
+   "antifolate"
+  ]
+ },
+ {
+  "rxcui": 69749,
+  "namaEn": "valsartan",
+  "namaId": "Valsartan",
+  "kelas": [
+   "arb"
+  ]
+ },
+ {
+  "rxcui": 1309396,
+  "namaEn": "vardenafil",
+  "namaId": "Vardenafil",
+  "kelas": [
+   "pde5"
+  ]
+ },
+ {
+  "rxcui": 235988,
+  "namaEn": "venlafaxine",
+  "namaId": "Venlafaxin",
+  "kelas": [
+   "snri",
+   "serotonergik"
+  ]
+ },
+ {
+  "rxcui": 11170,
+  "namaEn": "verapamil",
+  "namaId": "Verapamil",
+  "kelas": [
+   "ccbnd",
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 121243,
+  "namaEn": "voriconazole",
+  "namaId": "Vorikonazol",
+  "kelas": [
+   "azole",
+   "cyp3a4_inhibitor"
+  ]
+ },
+ {
+  "rxcui": 11289,
+  "namaEn": "warfarin",
+  "namaId": "Warfarin",
+  "kelas": [
+   "warfarin"
+  ]
+ }
+]
