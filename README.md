@@ -1,5 +1,7 @@
 # racik-ddi — API Interaksi Obat (Indonesia) 💊
 
+**🌐 Live:** https://racik-ddi-1016829836531.asia-southeast2.run.app · **Docs:** [/docs](https://racik-ddi-1016829836531.asia-southeast2.run.app/docs)
+
 API interaksi obat **berbahasa Indonesia**, open & gratis. Dataset **kurasi mandiri**
 berbasis pengetahuan klinis publik (CYP450, QT, serotonergik, hiperkalemia, dll) —
 **bukan turunan DDInter/DrugBank**, jadi bebas dipakai komersial.
