@@ -1,0 +1,65 @@
+name: image
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: image-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  IMAGE: ghcr.io/hilmanmustofaa/racik-ddi
+
+jobs:
+  build-push:
+    runs-on: ubuntu-latest
+    # Only this job may write packages; actions are pinned by commit (same pins as racik deploy.yml).
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build
+        run: docker build -t "racik-ddi:smoke" .
+
+      - name: Smoke GET /v1/meta
+        run: |
+          set -euo pipefail
+          docker run -d --name ddi -p 127.0.0.1:8080:8080 racik-ddi:smoke
+          for _ in $(seq 1 30); do
+            if curl -fsS -o /dev/null http://127.0.0.1:8080/v1/meta; then echo "smoke ok"; exit 0; fi
+            sleep 1
+          done
+          docker logs ddi || true
+          echo "smoke failed: /v1/meta not 200 within 30s" >&2
+          exit 1
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push
+        run: |
+          set -euo pipefail
+          # Immutable tag only; racik pins the digest printed below, never a moving tag.
+          docker tag racik-ddi:smoke "$IMAGE:$GITHUB_SHA"
+          docker push "$IMAGE:$GITHUB_SHA"
+          digest="$(docker inspect --format '{{index .RepoDigests 0}}' "$IMAGE:$GITHUB_SHA")"
+          {
+            echo "### racik-ddi image"
+            echo "- tag: \`$IMAGE:$GITHUB_SHA\`"
+            echo "- digest: \`$digest\`"
+            echo "Pin this digest in racik \`deploy/compose.prod.yml\` by PR."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Cleanup
+        if: always()
+        run: docker rm -f ddi || true
